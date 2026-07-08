@@ -11,7 +11,7 @@ export default async function Home() {
     <>
       <section className="hero">
         <div className="container">
-          <h1>あなたと家族の"かかりつけ"に。</h1>
+          <h1>あなたと家族のかかりつけに。</h1>
           <p>さくらメディカルクリニックは、内科・皮膚科・予防接種まで幅広く対応する地域密着のクリニックです。</p>
           <Link href="/about" className="btn">当院についてはこちら</Link>
         </div>
